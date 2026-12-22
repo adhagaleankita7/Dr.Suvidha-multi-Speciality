@@ -1,0 +1,14 @@
+{
+  "name": "dr-suvidha-dental-aesthetic-care",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Dr. Suvidha Uikey's Dental Implant Care & Facial Aesthetic Centre, Nagpur.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  }
+}
